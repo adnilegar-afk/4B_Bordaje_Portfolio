@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Karylle D. Bordaje | 4A_Bordaje_PersonalPortfolio</title>
+  <meta name="description" content="Personal Digital Portfolio of Merry Karylle D. Bordaje — BSBA Marketing Management Student (4A), Dean's Lister, Working Student, and Aspiring Educator & Entrepreneur." />
+
+  <!-- Google Fonts: Playfair Display (Formal Executive Serif), Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            petalCream: '#F7F8F6',
+            blushSilk: '#EBF0EC',
+            roseCard: '#FFFFFF',
+            roseAccent: '#1B4D3E',
+            berryDeep: '#0F2922',
+            plumText: '#1A2421',
+            mauveMuted: '#52635D',
+            champagneGold: '#9A7B4F',
+          },
+          fontFamily: {
+            serifDisplay: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          boxShadow: {
+            'rose-soft': '0 14px 36px -10px rgba(27, 77, 62, 0.16)',
+            'petal-card': '0 10px 28px -8px rgba(15, 41, 34, 0.08)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F7F8F6;
+      color: #1A2421;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Refined Architectural Alabaster & Sage Background */
+    .bg-petal-aura {
+      background-image:
+        radial-gradient(at 10% 6%, rgba(27, 77, 62, 0.07) 0px, transparent 50%),
+        radial-gradient(at 90% 15%, rgba(154, 123, 79, 0.08) 0px, transparent 48%),
+        radial-gradient(at 50% 60%, rgba(235, 240, 236, 0.7) 0px, transparent 55%),
+        radial-gradient(at 85% 92%, rgba(27, 77, 62, 0.06) 0px, transparent 50%);
+    }
+
+    .text-rose-gradient {
+      background: linear-gradient(135deg, #1B4D3E 0%, #2C6E58 55%, #9A7B4F 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .glass-nav-feminine {
+      background: rgba(247, 248, 246, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(27, 77, 62, 0.14);
+    }
+
+    .silk-card {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid rgba(27, 77, 62, 0.14);
+      box-shadow: 0 10px 28px -8px rgba(15, 41, 34, 0.06);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .silk-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(27, 77, 62, 0.42);
+      box-shadow: 0 16px 36px -10px rgba(27, 77, 62, 0.15);
+    }
+
+    /* Interactive 3D Flip Card for Skills */
+    .flip-card {
+      perspective: 1000px;
+      min-height: 225px;
+    }
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 225px;
+      transition: transform 0.65s cubic-bezier(0.23, 1, 0.32, 1);
+      transform-style: preserve-3d;
+    }
+    .flip-card.flipped .flip-card-inner,
+    .flip-card:hover .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-card-front,
+    .flip-card-back {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 1.5rem;
+    }
+    .flip-card-back {
+      transform: rotateY(180deg);
+    }
+
+    .nav-link.active {
+      color: #0F2922;
+      background: rgba(27, 77, 62, 0.12);
+      border-color: rgba(27, 77, 62, 0.35);
+      font-weight: 600;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F7F8F6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B9C7C1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #1B4D3E;
+    }
+  </style>
+</head>
+<body class="bg-petal-aura antialiased selection:bg-roseAccent selection:text-white">
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm pointer-events-none"></div>
+
+  <!-- Top Formal Header Strip -->
+  <div class="bg-[#EBF0EC] border-b border-roseAccent/15 text-xs font-mono text-mauveMuted py-2 px-4 sm:px-8">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-award text-roseAccent"></i>
+        <span class="text-berryDeep font-semibold tracking-wide">4A_Bordaje_PersonalPortfolio</span>
+        <span class="hidden sm:inline text-roseAccent/30">•</span>
+        <span class="hidden sm:inline">BSBA Marketing Management • Section 4A</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="flex items-center gap-1.5">
+          <i class="fa-solid fa-location-dot text-roseAccent"></i>
+          <span>Opol Community College, PH</span>
+        </span>
+        <span class="text-roseAccent/30">|</span>
+        <span id="ph-live-clock" class="text-berryDeep font-medium">Loading PHT...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphic Navigation Header -->
+  <header class="sticky top-0 z-40 glass-nav-feminine">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Feminine Monogram Emblem -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-roseAccent to-champagneGold text-white flex items-center justify-center font-serifDisplay font-bold italic text-xl shadow-rose-soft group-hover:scale-105 transition-transform">
+            MB
+          </div>
+          <div class="leading-tight">
+            <span class="font-serifDisplay font-bold text-lg tracking-tight text-berryDeep block">Merry Karylle</span>
+            <span class="font-mono text-[10px] uppercase tracking-widest text-roseAccent">Section 4A • Portfolio</span>
+          </div>
+        </a>
+
+        <!-- Desktop Menu (All 9 Required Sections) -->
+        <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-1">
+          <a href="#home" class="nav-link active px-3 py-1.5 rounded-full text-xs font-medium border border-transparent text-mauveMuted hover:text-berryDeep transition">Home</a>
+          <a href="#about" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium border border-transparent text-mauveMuted hover:text-berryDeep transition">About Me</a>
+          <a href="#education" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium border border-transparent text-mauveMuted hover:text-berryDeep transition">Education</a>
+          <a href="#skills" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium border border-transparent text-mauveMuted hover:text-berryDeep transition">My Skills</a>
+          <a href="#experiences" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium border border-transparent text-mauveMuted hover:text-berryDeep transition">My Experiences</a>
+          <a href="#achievements" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium border border-transparent text-mauveMuted hover:text-berryDeep transition">My Achievements</a>
+          <a href="#hobbies" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium border border-transparent text-mauveMuted hover:text-berryDeep transition">My Hobbies</a>
+          <a href="#goals" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium border border-transparent text-mauveMuted hover:text-berryDeep transition">My Goals</a>
+          <a href="#community" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium border border-transparent text-mauveMuted hover:text-berryDeep transition">Community</a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <div class="flex items-center gap-2 xl:hidden">
+          <button id="mobile-menu-btn" aria-label="Toggle Navigation Menu" class="p-2.5 rounded-full bg-white border border-roseAccent/25 text-berryDeep hover:border-roseAccent transition shadow-sm">
+            <i class="fa-solid fa-bars text-base" id="mobile-menu-icon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-[#F7F8F6]/95 backdrop-blur-lg border-b border-roseAccent/15 px-4 pt-2 pb-5">
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+        <a href="#home" class="mobile-nav-link px-3.5 py-2.5 rounded-2xl bg-white border border-roseAccent/15 text-xs font-medium text-berryDeep hover:border-roseAccent">01. Home</a>
+        <a href="#about" class="mobile-nav-link px-3.5 py-2.5 rounded-2xl bg-white border border-roseAccent/15 text-xs font-medium text-berryDeep hover:border-roseAccent">02. About Me</a>
+        <a href="#education" class="mobile-nav-link px-3.5 py-2.5 rounded-2xl bg-white border border-roseAccent/15 text-xs font-medium text-berryDeep hover:border-roseAccent">03. Education</a>
+        <a href="#skills" class="mobile-nav-link px-3.5 py-2.5 rounded-2xl bg-white border border-roseAccent/15 text-xs font-medium text-berryDeep hover:border-roseAccent">04. My Skills</a>
+        <a href="#experiences" class="mobile-nav-link px-3.5 py-2.5 rounded-2xl bg-white border border-roseAccent/15 text-xs font-medium text-berryDeep hover:border-roseAccent">05. My Experiences</a>
+        <a href="#achievements" class="mobile-nav-link px-3.5 py-2.5 rounded-2xl bg-white border border-roseAccent/15 text-xs font-medium text-berryDeep hover:border-roseAccent">06. My Achievements</a>
+        <a href="#hobbies" class="mobile-nav-link px-3.5 py-2.5 rounded-2xl bg-white border border-roseAccent/15 text-xs font-medium text-berryDeep hover:border-roseAccent">07. My Hobbies</a>
+        <a href="#goals" class="mobile-nav-link px-3.5 py-2.5 rounded-2xl bg-white border border-roseAccent/15 text-xs font-medium text-berryDeep hover:border-roseAccent">08. My Goals</a>
+        <a href="#community" class="mobile-nav-link col-span-2 sm:col-span-1 px-3.5 py-2.5 rounded-2xl bg-white border border-roseAccent/15 text-xs font-medium text-berryDeep hover:border-roseAccent">09. Community Works</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-24 sm:space-y-32">
+
+    <!-- ===================================================================== -->
+    <!-- 01. HOME                                                              -->
+    <!-- ===================================================================== -->
+    <section id="home" class="scroll-mt-24 pt-2">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Column: Formal Editorial Portrait Frame -->
+        <div class="lg:col-span-5 order-1 lg:order-2">
+          <div class="silk-card rounded-[2rem] p-5 sm:p-6 relative overflow-hidden">
+            <div class="absolute -top-10 -right-10 w-40 h-40 bg-roseAccent/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-champagneGold/15 rounded-full blur-3xl pointer-events-none"></div>
+
+            <!-- Structured Executive Portrait Frame -->
+            <div class="relative aspect-[4/5] w-full rounded-[1.5rem] overflow-hidden bg-gradient-to-b from-blushSilk to-[#DCE5DF] border border-roseAccent/25 shadow-inner flex flex-col items-center justify-center">
+              <img 
+                id="profile-photo" 
+                src="bbbbbbbb.jpeg" 
+                alt="Merry Karylle D. Bordaje Formal Portrait" 
+                class="w-full h-full object-cover object-top"
+                onerror="this.style.display='none'; document.getElementById('photo-fallback').classList.remove('hidden');"
+              />
+
+              <!-- Graceful Fallback -->
+              <div id="photo-fallback" class="hidden flex flex-col items-center justify-center text-center p-6 space-y-3">
+                <div class="w-28 h-28 rounded-full bg-gradient-to-br from-roseAccent to-champagneGold flex items-center justify-center shadow-rose-soft text-white">
+                  <span class="font-serifDisplay italic text-4xl font-bold">MB</span>
+                </div>
+                <p class="font-serifDisplay font-bold text-2xl text-berryDeep">Merry Karylle D. Bordaje</p>
+                <p class="text-xs text-mauveMuted max-w-[230px]">
+                  Make sure <code class="text-roseAccent font-semibold">bbbbbbbb.jpeg</code> is uploaded in the same GitHub folder as <code class="text-roseAccent font-semibold">index.html</code>.
+                </p>
+              </div>
+
+              <!-- Formal Floating Nameplate -->
+              <div class="absolute bottom-3 left-3 right-3 p-3.5 rounded-2xl bg-white/95 backdrop-blur-md border border-roseAccent/20 flex items-center justify-between shadow-sm">
+                <div>
+                  <p class="text-[10px] font-mono text-roseAccent uppercase tracking-wider">BSBA Marketing Management • 4A</p>
+                  <p class="text-xs text-berryDeep font-bold">Opol Community College</p>
+                </div>
+                <span class="w-8 h-8 rounded-full bg-blushSilk text-roseAccent flex items-center justify-center text-xs">
+                  <i class="fa-solid fa-briefcase"></i>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Identity, Personal Tagline & Welcome -->
+        <div class="lg:col-span-7 order-2 lg:order-1 space-y-6">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-roseAccent/25 text-roseAccent font-mono text-xs shadow-sm">
+            <i class="fa-solid fa-compass text-[11px]"></i>
+            <span>EXECUTIVE DIGITAL PORTFOLIO • SECTION 4A</span>
+          </div>
+                <p class="font-serifDisplay font-bold text-2xl text-berryDeep">Merry Karylle D. Bordaje</p>
+                <p class="text-xs text-mauveMuted max-w-[230px]">
+                  Make sure <code class="text-roseAccent font-semibold">aaaaa.jpeg</code> is uploaded in the same GitHub folder as <code class="text-roseAccent font-semibold">index.html</code>.
+                </p>
+              </div>
+
+              <!-- Soft Floating Nameplate -->
+              <div class="absolute bottom-3 left-3 right-3 p-3.5 rounded-2xl bg-white/90 backdrop-blur-md border border-roseAccent/20 flex items-center justify-between shadow-sm">
+                <div>
+                  <p class="text-[10px] font-mono text-roseAccent uppercase tracking-wider">BSBA Marketing Management • 4A</p>
+                  <p class="text-xs text-berryDeep font-bold">Opol Community College</p>
+                </div>
+                <span class="w-8 h-8 rounded-full bg-blushSilk text-roseAccent flex items-center justify-center text-xs">
+                  <i class="fa-solid fa-heart"></i>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Identity, Personal Tagline & Welcome -->
+        <div class="lg:col-span-7 order-2 lg:order-1 space-y-6">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-roseAccent/25 text-roseAccent font-mono text-xs shadow-sm">
+            <i class="fa-solid fa-wand-magic-sparkles text-[11px]"></i>
+            <span>PERSONAL DIGITAL PORTFOLIO • SECTION 4A</span>
+          </div>
+
+          <div class="space-y-3">
+            <h1 class="font-serifDisplay text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.05] text-berryDeep">
+              Merry Karylle <span class="italic text-rose-gradient">D. Bordaje</span>
+            </h1>
+            <p class="font-serifDisplay italic text-xl sm:text-2xl font-semibold text-roseAccent leading-snug">
+              “Dream big, stay humble, work hard, and trust God's plans.”
+            </p>
+          </div>
+
+          <p class="text-mauveMuted text-base sm:text-lg leading-relaxed max-w-2xl">
+            Welcome to my digital portfolio! I am a 4th-year <span class="text-berryDeep font-semibold">BSBA Marketing Management</span> student at Opol Community College, a proud Dean’s List awardee, and a dedicated working student. Blending creative artistry, disciplined time management, and genuine warmth, I strive to grow into an inspiring entrepreneur, educator, and global citizen.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#experiences" class="px-6 py-3.5 rounded-full bg-gradient-to-r from-roseAccent to-berryDeep text-white font-semibold text-sm hover:brightness-110 transition shadow-rose-soft flex items-center gap-2">
+              <span>Discover My Story</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+            <a href="#goals" class="px-6 py-3.5 rounded-full bg-white border border-roseAccent/30 text-berryDeep font-semibold text-sm hover:bg-blushSilk transition flex items-center gap-2">
+              <i class="fa-solid fa-star text-champagneGold"></i>
+              <span>My Dreams & Goals</span>
+            </a>
+            <button onclick="copyPortfolioUrl()" class="w-11 h-11 rounded-full bg-white border border-roseAccent/25 text-mauveMuted hover:text-roseAccent hover:border-roseAccent transition flex items-center justify-center" title="Copy Portfolio Link">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlights Ribbon -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-12">
+        <div class="silk-card rounded-3xl p-5 text-center sm:text-left">
+          <div class="w-10 h-10 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center mb-3 mx-auto sm:mx-0">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <p class="font-serifDisplay text-2xl font-bold text-berryDeep">Dean’s Lister</p>
+          <p class="text-xs text-mauveMuted mt-1">Consistent Honor Student (Elem to College)</p>
+        </div>
+
+        <div class="silk-card rounded-3xl p-5 text-center sm:text-left">
+          <div class="w-10 h-10 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center mb-3 mx-auto sm:mx-0">
+            <i class="fa-solid fa-briefcase"></i>
+          </div>
+          <p class="font-serifDisplay text-2xl font-bold text-berryDeep">Working Student</p>
+          <p class="text-xs text-mauveMuted mt-1">Resilient, disciplined & service-driven</p>
+        </div>
+
+        <div class="silk-card rounded-3xl p-5 text-center sm:text-left">
+          <div class="w-10 h-10 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center mb-3 mx-auto sm:mx-0">
+            <i class="fa-solid fa-certificate"></i>
+          </div>
+          <p class="font-serifDisplay text-2xl font-bold text-roseAccent">15+ Certificates</p>
+          <p class="text-xs text-mauveMuted mt-1">Seminars, Trainings & Art Contests</p>
+        </div>
+
+        <div class="silk-card rounded-3xl p-5 text-center sm:text-left">
+          <div class="w-10 h-10 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center mb-3 mx-auto sm:mx-0">
+            <i class="fa-solid fa-torii-gate"></i>
+          </div>
+          <p class="font-serifDisplay text-2xl font-bold text-berryDeep">Global Dream</p>
+          <p class="text-xs text-mauveMuted mt-1">Future Educator & Entrepreneur in Japan</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 02. ABOUT ME                                                          -->
+    <!-- ===================================================================== -->
+    <section id="about" class="scroll-mt-24">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="font-mono text-xs uppercase tracking-widest text-roseAccent block mb-2">02 / Grace, Grit & Character</span>
+        <h2 class="font-serifDisplay text-3xl sm:text-5xl font-bold text-berryDeep">About Me</h2>
+        <p class="text-sm text-mauveMuted mt-2">
+          A closer look into who I am, the values that anchor me, and the heart behind my work.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Main Narrative Card -->
+        <div class="lg:col-span-7 silk-card rounded-[2rem] p-7 sm:p-9 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blushSilk text-roseAccent font-mono text-xs font-medium">
+              <i class="fa-solid fa-feather-pointed"></i>
+              <span>MY STORY & PERSONALITY</span>
+            </span>
+            <h3 class="font-serifDisplay text-2xl sm:text-3xl font-bold text-berryDeep">
+              Balancing Academic Excellence with Real-World Perseverance
+            </h3>
+            <p class="text-mauveMuted leading-relaxed text-sm sm:text-base">
+              I am a hardworking, responsible, and goal-oriented individual with a strong commitment to continuous learning and personal development. As a <span class="text-berryDeep font-semibold">working student</span> pursuing a Bachelor of Science in Business Administration major in Marketing Management at <span class="text-berryDeep font-semibold">Opol Community College</span>, I have cultivated strong time management, adaptability, teamwork, and customer service skills.
+            </p>
+            <p class="text-mauveMuted leading-relaxed text-sm sm:text-base">
+              I deeply value <span class="text-roseAccent font-semibold">honesty, respect, responsibility, faith, and perseverance</span>. Whether I am serving customers, leading academic research groups, writing creatively, or learning Japanese and Arabic, I aspire to grow professionally, explore meaningful opportunities, and contribute positively to both the workplace and the community.
+            </p>
+          </div>
+
+          <div class="pt-5 border-t border-roseAccent/15 grid grid-cols-3 gap-4 text-center">
+            <div>
+              <span class="block font-serifDisplay font-bold text-xl text-berryDeep">Faith-Led</span>
+              <span class="text-xs text-mauveMuted">Trusting God's Plan</span>
+            </div>
+            <div class="border-x border-roseAccent/15">
+              <span class="block font-serifDisplay font-bold text-xl text-roseAccent">Diligent</span>
+              <span class="text-xs text-mauveMuted">Working Student</span>
+            </div>
+            <div>
+              <span class="block font-serifDisplay font-bold text-xl text-berryDeep">Creative</span>
+              <span class="text-xs text-mauveMuted">Writer & Artist</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 Core Values Cards -->
+        <div class="lg:col-span-5 flex flex-col justify-between gap-3.5">
+          <div class="silk-card rounded-2xl p-4.5 p-5 flex items-center gap-4">
+            <div class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-heart-circle-check"></i>
+            </div>
+            <div>
+              <h4 class="font-serifDisplay font-bold text-lg text-berryDeep">Honesty & Respect</h4>
+              <p class="text-xs text-mauveMuted leading-relaxed">Treating every classmate, customer, and colleague with genuine integrity and kindness.</p>
+            </div>
+          </div>
+
+          <div class="silk-card rounded-2xl p-5 flex items-center gap-4">
+            <div class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <div>
+              <h4 class="font-serifDisplay font-bold text-lg text-berryDeep">Responsibility & Discipline</h4>
+              <p class="text-xs text-mauveMuted leading-relaxed">Mastering time management to excel simultaneously in studies and employment.</p>
+            </div>
+          </div>
+
+          <div class="silk-card rounded-2xl p-5 flex items-center gap-4">
+            <div class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-hands-praying"></i>
+            </div>
+            <div>
+              <h4 class="font-serifDisplay font-bold text-lg text-berryDeep">Unwavering Faith</h4>
+              <p class="text-xs text-mauveMuted leading-relaxed">Staying humble, working hard, and trusting God’s timing and purpose in every season.</p>
+            </div>
+          </div>
+
+          <div class="silk-card rounded-2xl p-5 flex items-center gap-4">
+            <div class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-seedling"></i>
+            </div>
+            <div>
+              <h4 class="font-serifDisplay font-bold text-lg text-berryDeep">Perseverance & Growth</h4>
+              <p class="text-xs text-mauveMuted leading-relaxed">Embracing challenges as stepping stones toward personal and career excellence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 03. EDUCATION                                                         -->
+    <!-- ===================================================================== -->
+    <section id="education" class="scroll-mt-24">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="font-mono text-xs uppercase tracking-widest text-roseAccent block mb-2">03 / Scholastic Journey</span>
+        <h2 class="font-serifDisplay text-3xl sm:text-5xl font-bold text-berryDeep">Educational Background</h2>
+        <p class="text-sm text-mauveMuted mt-2">
+          A consistent record of academic honors from elementary foundation to college marketing studies.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- College -->
+        <div class="silk-card rounded-[2rem] p-7 border-l-4 border-l-roseAccent space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-3 py-1 rounded-full bg-roseAccent text-white font-mono text-xs">4th Year College • Present</span>
+            <span class="font-mono text-xs text-roseAccent font-semibold">Dean's List Awardee</span>
+          </div>
+          <h3 class="font-serifDisplay text-2xl font-bold text-berryDeep">
+            Opol Community College
+          </h3>
+          <p class="text-sm font-semibold text-roseAccent">
+            Bachelor of Science in Business Administration — Major in Marketing Management
+          </p>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Recognized as a <strong class="text-berryDeep">Dean’s List Awardee</strong> while balancing work commitments and leading group research studies in marketing and business operations.
+          </p>
+        </div>
+
+        <!-- Senior High School -->
+        <div class="silk-card rounded-[2rem] p-7 border-l-4 border-l-champagneGold space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-3 py-1 rounded-full bg-blushSilk text-berryDeep font-mono text-xs">Senior High School</span>
+            <span class="font-mono text-xs text-champagneGold font-semibold">Graduated With Honors</span>
+          </div>
+          <h3 class="font-serifDisplay text-2xl font-bold text-berryDeep">
+            Senior High School
+          </h3>
+          <p class="text-sm font-semibold text-mauveMuted">Academic Track Graduate</p>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Demonstrated strong academic dedication, creative excellence in poster and slogan competitions, and consistent honor standing.
+          </p>
+        </div>
+
+        <!-- Junior High School -->
+        <div class="silk-card rounded-[2rem] p-7 border-l-4 border-l-roseAccent/60 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-3 py-1 rounded-full bg-blushSilk text-berryDeep font-mono text-xs">Junior High School</span>
+            <span class="font-mono text-xs text-roseAccent font-semibold">With Honors</span>
+          </div>
+          <h3 class="font-serifDisplay text-2xl font-bold text-berryDeep">
+            Cogon National High School
+          </h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Maintained consistent academic excellence, earning honor ribbons, medals, and school-wide recognition for creative and academic endeavors.
+          </p>
+        </div>
+
+        <!-- Elementary -->
+        <div class="silk-card rounded-[2rem] p-7 border-l-4 border-l-champagneGold/70 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-3 py-1 rounded-full bg-blushSilk text-berryDeep font-mono text-xs">Elementary Education</span>
+            <span class="font-mono text-xs text-champagneGold font-semibold">With Honors</span>
+          </div>
+          <h3 class="font-serifDisplay text-2xl font-bold text-berryDeep">
+            City Central Elementary School
+          </h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Built an early foundation of curiosity, discipline, and scholastic achievement as a consistent honor student.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 04. MY SKILLS (Interactive Filter + 3D Flip Cards)                    -->
+    <!-- ===================================================================== -->
+    <section id="skills" class="scroll-mt-24">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 gap-6">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-widest text-roseAccent block mb-2">04 / Strengths & Capabilities</span>
+          <h2 class="font-serifDisplay text-3xl sm:text-5xl font-bold text-berryDeep">Skills & Talents</h2>
+          <p class="text-xs text-mauveMuted mt-1">Hover or tap any card to flip and discover how each skill shines in action.</p>
+        </div>
+
+        <div id="skill-filters" class="flex flex-wrap gap-2">
+          <button data-filter="all" class="skill-filter-btn active px-4 py-2 rounded-full text-xs font-semibold bg-roseAccent text-white transition shadow-sm">All Skills</button>
+          <button data-filter="business" class="skill-filter-btn px-4 py-2 rounded-full text-xs font-medium bg-white border border-roseAccent/20 text-mauveMuted hover:text-berryDeep transition">Business & Service</button>
+          <button data-filter="leadership" class="skill-filter-btn px-4 py-2 rounded-full text-xs font-medium bg-white border border-roseAccent/20 text-mauveMuted hover:text-berryDeep transition">Leadership & Teamwork</button>
+          <button data-filter="creative" class="skill-filter-btn px-4 py-2 rounded-full text-xs font-medium bg-white border border-roseAccent/20 text-mauveMuted hover:text-berryDeep transition">Creativity & Growth</button>
+        </div>
+      </div>
+
+      <div id="skills-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- 1. Leadership -->
+        <div class="flip-card skill-item cursor-pointer" data-category="leadership" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card-inner">
+            <div class="flip-card-front silk-card p-6 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg"><i class="fa-solid fa-crown"></i></span>
+                <span class="font-mono text-[10px] uppercase text-roseAccent">Leadership</span>
+              </div>
+              <div>
+                <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Leadership</h3>
+                <p class="text-xs text-mauveMuted mt-1">Guiding academic groups & coordinating team tasks smoothly.</p>
+              </div>
+              <span class="text-[11px] font-mono text-roseAccent">Tap / Hover to flip →</span>
+            </div>
+            <div class="flip-card-back bg-gradient-to-br from-roseAccent to-berryDeep text-white p-6 flex flex-col justify-between shadow-rose-soft">
+              <span class="font-mono text-xs uppercase text-emerald-200">In Practice</span>
+              <p class="text-xs sm:text-sm leading-relaxed">
+                Experienced in leading college research groups, delegating responsibilities, and uniting classmates toward successful presentations.
+              </p>
+              <span class="text-[11px] font-mono text-emerald-200">Core Strength</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Communication -->
+        <div class="flip-card skill-item cursor-pointer" data-category="leadership" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card-inner">
+            <div class="flip-card-front silk-card p-6 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg"><i class="fa-solid fa-comments"></i></span>
+                <span class="font-mono text-[10px] uppercase text-roseAccent">Interpersonal</span>
+              </div>
+              <div>
+                <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Communication</h3>
+                <p class="text-xs text-mauveMuted mt-1">Clear, warm, and effective collaboration with peers & clients.</p>
+              </div>
+              <span class="text-[11px] font-mono text-roseAccent">Tap / Hover to flip →</span>
+            </div>
+            <div class="flip-card-back bg-gradient-to-br from-roseAccent to-berryDeep text-white p-6 flex flex-col justify-between shadow-rose-soft">
+              <span class="font-mono text-xs uppercase text-emerald-200">In Practice</span>
+              <p class="text-xs sm:text-sm leading-relaxed">
+                Honed through front-facing customer service roles, research defenses, and multilingual study in Japanese and Arabic.
+              </p>
+              <span class="text-[11px] font-mono text-emerald-200">Core Strength</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Business and Marketing -->
+        <div class="flip-card skill-item cursor-pointer" data-category="business" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card-inner">
+            <div class="flip-card-front silk-card p-6 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg"><i class="fa-solid fa-bag-shopping"></i></span>
+                <span class="font-mono text-[10px] uppercase text-roseAccent">Commerce</span>
+              </div>
+              <div>
+                <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Business & Marketing</h3>
+                <p class="text-xs text-mauveMuted mt-1">Operations, marketing strategy, budgeting & direct selling.</p>
+              </div>
+              <span class="text-[11px] font-mono text-roseAccent">Tap / Hover to flip →</span>
+            </div>
+            <div class="flip-card-back bg-gradient-to-br from-roseAccent to-berryDeep text-white p-6 flex flex-col justify-between shadow-rose-soft">
+              <span class="font-mono text-xs uppercase text-emerald-200">In Practice</span>
+              <p class="text-xs sm:text-sm leading-relaxed">
+                Combines 4 years of BSBA Marketing Management training with hands-on small-scale buying and selling activities.
+              </p>
+              <span class="text-[11px] font-mono text-emerald-200">Major Competency</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Time Management -->
+        <div class="flip-card skill-item cursor-pointer" data-category="business" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card-inner">
+            <div class="flip-card-front silk-card p-6 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg"><i class="fa-solid fa-hourglass-half"></i></span>
+                <span class="font-mono text-[10px] uppercase text-roseAccent">Discipline</span>
+              </div>
+              <div>
+                <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Time Management</h3>
+                <p class="text-xs text-mauveMuted mt-1">Balancing Dean's List academics with employment shifts.</p>
+              </div>
+              <span class="text-[11px] font-mono text-roseAccent">Tap / Hover to flip →</span>
+            </div>
+            <div class="flip-card-back bg-gradient-to-br from-roseAccent to-berryDeep text-white p-6 flex flex-col justify-between shadow-rose-soft">
+              <span class="font-mono text-xs uppercase text-emerald-200">In Practice</span>
+              <p class="text-xs sm:text-sm leading-relaxed">
+                Successfully juggled demanding shift schedules at Mang Inasal and W.L. Foods while maintaining Dean's List grades.
+              </p>
+              <span class="text-[11px] font-mono text-emerald-200">Proven Habit</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Customer Service -->
+        <div class="flip-card skill-item cursor-pointer" data-category="business" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card-inner">
+            <div class="flip-card-front silk-card p-6 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg"><i class="fa-solid fa-face-smile-beam"></i></span>
+                <span class="font-mono text-[10px] uppercase text-roseAccent">Hospitality</span>
+              </div>
+              <div>
+                <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Customer Service</h3>
+                <p class="text-xs text-mauveMuted mt-1">Attentive assistance, order accuracy & warm hospitality.</p>
+              </div>
+              <span class="text-[11px] font-mono text-roseAccent">Tap / Hover to flip →</span>
+            </div>
+            <div class="flip-card-back bg-gradient-to-br from-roseAccent to-berryDeep text-white p-6 flex flex-col justify-between shadow-rose-soft">
+              <span class="font-mono text-xs uppercase text-emerald-200">In Practice</span>
+              <p class="text-xs sm:text-sm leading-relaxed">
+                Delivered courteous, fast-paced customer assistance as a Service Crew member at Mang Inasal.
+              </p>
+              <span class="text-[11px] font-mono text-emerald-200">Service Excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Creativity -->
+        <div class="flip-card skill-item cursor-pointer" data-category="creative" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card-inner">
+            <div class="flip-card-front silk-card p-6 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg"><i class="fa-solid fa-palette"></i></span>
+                <span class="font-mono text-[10px] uppercase text-roseAccent">Artistry</span>
+              </div>
+              <div>
+                <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Creativity & Art</h3>
+                <p class="text-xs text-mauveMuted mt-1">Creative writing, drawing, poster & slogan ideation.</p>
+              </div>
+              <span class="text-[11px] font-mono text-roseAccent">Tap / Hover to flip →</span>
+            </div>
+            <div class="flip-card-back bg-gradient-to-br from-roseAccent to-berryDeep text-white p-6 flex flex-col justify-between shadow-rose-soft">
+              <span class="font-mono text-xs uppercase text-emerald-200">In Practice</span>
+              <p class="text-xs sm:text-sm leading-relaxed">
+                Awarded medals and certificates in school poster-making and slogan-making contests, with a passion for writing a book.
+              </p>
+              <span class="text-[11px] font-mono text-emerald-200">Award-Winning</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Teamwork -->
+        <div class="flip-card skill-item cursor-pointer" data-category="leadership" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card-inner">
+            <div class="flip-card-front silk-card p-6 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg"><i class="fa-solid fa-people-group"></i></span>
+                <span class="font-mono text-[10px] uppercase text-roseAccent">Synergy</span>
+              </div>
+              <div>
+                <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Teamwork</h3>
+                <p class="text-xs text-mauveMuted mt-1">Cooperative collaboration across store, factory & school teams.</p>
+              </div>
+              <span class="text-[11px] font-mono text-roseAccent">Tap / Hover to flip →</span>
+            </div>
+            <div class="flip-card-back bg-gradient-to-br from-roseAccent to-berryDeep text-white p-6 flex flex-col justify-between shadow-rose-soft">
+              <span class="font-mono text-xs uppercase text-emerald-200">In Practice</span>
+              <p class="text-xs sm:text-sm leading-relaxed">
+                Worked seamlessly alongside kitchen/service crews, production lines, and academic groupmates to meet shared goals.
+              </p>
+              <span class="text-[11px] font-mono text-emerald-200">Team Player</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Adaptability -->
+        <div class="flip-card skill-item cursor-pointer" data-category="creative" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card-inner">
+            <div class="flip-card-front silk-card p-6 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg"><i class="fa-solid fa-butterfly"></i></span>
+                <span class="font-mono text-[10px] uppercase text-roseAccent">Agility</span>
+              </div>
+              <div>
+                <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Adaptability</h3>
+                <p class="text-xs text-mauveMuted mt-1">Eager to learn new skills & thrive in diverse environments.</p>
+              </div>
+              <span class="text-[11px] font-mono text-roseAccent">Tap / Hover to flip →</span>
+            </div>
+            <div class="flip-card-back bg-gradient-to-br from-roseAccent to-berryDeep text-white p-6 flex flex-col justify-between shadow-rose-soft">
+              <span class="font-mono text-xs uppercase text-emerald-200">In Practice</span>
+              <p class="text-xs sm:text-sm leading-relaxed">
+                Quickly mastered food service, manufacturing quality standards, small business retail, and foreign language study.
+              </p>
+              <span class="text-[11px] font-mono text-emerald-200">Fast Learner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 05. MY EXPERIENCES                                                    -->
+    <!-- ===================================================================== -->
+    <section id="experiences" class="scroll-mt-24">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="font-mono text-xs uppercase tracking-widest text-roseAccent block mb-2">05 / Work, Leadership & Enterprise</span>
+        <h2 class="font-serifDisplay text-3xl sm:text-5xl font-bold text-berryDeep">Work & Academic Experiences</h2>
+        <p class="text-sm text-mauveMuted mt-2">
+          Click any card below to expand full responsibilities and contributions.
+        </p>
+      </div>
+
+      <div class="space-y-4 max-w-4xl mx-auto">
+        <!-- Exp 1: Mang Inasal -->
+        <div class="silk-card rounded-3xl overflow-hidden">
+          <button onclick="toggleExperience(this)" class="w-full p-6 text-left flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-blushSilk/40 transition">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-utensils"></i>
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="font-serifDisplay text-xl sm:text-2xl font-bold text-berryDeep">Service Crew</h3>
+                  <span class="px-3 py-0.5 rounded-full bg-roseAccent/15 text-roseAccent font-mono text-xs">Mang Inasal</span>
+                </div>
+                <p class="text-xs sm:text-sm text-mauveMuted">Customer Assistance, Food Preparation & Service Operations</p>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-down text-roseAccent transition-transform duration-300 rotate-180 self-end sm:self-center"></i>
+          </button>
+          <div class="exp-body px-6 pb-6 pt-2 border-t border-roseAccent/10 text-sm text-mauveMuted">
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
+              <li class="flex items-start gap-2"><i class="fa-solid fa-heart text-roseAccent text-xs mt-1"></i> Assisted customers warmly and handled food orders accurately.</li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-heart text-roseAccent text-xs mt-1"></i> Performed food preparation and meal assembly with care.</li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-heart text-roseAccent text-xs mt-1"></i> Maintained strict cleanliness and followed workplace procedures.</li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-heart text-roseAccent text-xs mt-1"></i> Collaborated closely with team members to ensure fast, efficient service.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Exp 2: W.L. Foods -->
+        <div class="silk-card rounded-3xl overflow-hidden">
+          <button onclick="toggleExperience(this)" class="w-full p-6 text-left flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-blushSilk/40 transition">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-boxes-packing"></i>
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="font-serifDisplay text-xl sm:text-2xl font-bold text-berryDeep">Production Worker</h3>
+                  <span class="px-3 py-0.5 rounded-full bg-champagneGold/20 text-berryDeep font-mono text-xs">W.L. Foods</span>
+                </div>
+                <p class="text-xs sm:text-sm text-mauveMuted">Daily Food Production & Quality Assurance</p>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-down text-roseAccent transition-transform duration-300 self-end sm:self-center"></i>
+          </button>
+          <div class="exp-body hidden px-6 pb-6 pt-2 border-t border-roseAccent/10 text-sm text-mauveMuted">
+            <ul class="space-y-2 pt-2">
+              <li class="flex items-start gap-2"><i class="fa-solid fa-heart text-roseAccent text-xs mt-1"></i> Assisted in daily food production activities with speed and precision.</li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-heart text-roseAccent text-xs mt-1"></i> Followed strict production procedures and food quality standards.</li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-heart text-roseAccent text-xs mt-1"></i> Maintained cleanliness and systematic organization in the workplace.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Exp 3: Academic & Leadership Experience -->
+        <div class="silk-card rounded-3xl overflow-hidden">
+          <button onclick="toggleExperience(this)" class="w-full p-6 text-left flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-blushSilk/40 transition">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-book-open-reader"></i>
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="font-serifDisplay text-xl sm:text-2xl font-bold text-berryDeep">Academic & Research Group Leader</h3>
+                  <span class="px-3 py-0.5 rounded-full bg-roseAccent/15 text-roseAccent font-mono text-xs">Opol Community College</span>
+                </div>
+                <p class="text-xs sm:text-sm text-mauveMuted">Project Coordination, Data Analysis & Research Presentations</p>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-down text-roseAccent transition-transform duration-300 self-end sm:self-center"></i>
+          </button>
+          <div class="exp-body hidden px-6 pb-6 pt-2 border-t border-roseAccent/10 text-sm text-mauveMuted">
+            <ul class="space-y-2 pt-2">
+              <li class="flex items-start gap-2"><i class="fa-solid fa-heart text-roseAccent text-xs mt-1"></i> Served as group leader in academic research projects.</li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-heart text-roseAccent text-xs mt-1"></i> Coordinated group tasks and fostered supportive team collaboration.</li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-heart text-roseAccent text-xs mt-1"></i> Participated in data gathering, analysis, report preparation, and research presentations.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Exp 4: Small Business Experience -->
+        <div class="silk-card rounded-3xl overflow-hidden">
+          <button onclick="toggleExperience(this)" class="w-full p-6 text-left flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-blushSilk/40 transition">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-store"></i>
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="font-serifDisplay text-xl sm:text-2xl font-bold text-berryDeep">Small Business Entrepreneur</h3>
+                  <span class="px-3 py-0.5 rounded-full bg-champagneGold/20 text-berryDeep font-mono text-xs">Buying & Selling</span>
+                </div>
+                <p class="text-xs sm:text-sm text-mauveMuted">Product Handling, Retail Sales & Basic Business Operations</p>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-down text-roseAccent transition-transform duration-300 self-end sm:self-center"></i>
+          </button>
+          <div class="exp-body hidden px-6 pb-6 pt-2 border-t border-roseAccent/10 text-sm text-mauveMuted">
+            <ul class="space-y-2 pt-2">
+              <li class="flex items-start gap-2"><i class="fa-solid fa-heart text-roseAccent text-xs mt-1"></i> Participated in small-scale buying and selling activities.</li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-heart text-roseAccent text-xs mt-1"></i> Gained practical knowledge of product handling, customer relations, sales, and budgeting.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 06. MY ACHIEVEMENTS (Interactive Spotlight Showcase)                  -->
+    <!-- ===================================================================== -->
+    <section id="achievements" class="scroll-mt-24">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-widest text-roseAccent block mb-2">06 / Honors, Contests & Certificates</span>
+          <h2 class="font-serifDisplay text-3xl sm:text-5xl font-bold text-berryDeep">Achievements & Certificates</h2>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <span id="achievement-counter" class="font-mono text-xs text-mauveMuted mr-1">01 / 06</span>
+          <button id="prev-achievement" aria-label="Previous Achievement" class="w-10 h-10 rounded-full bg-white border border-roseAccent/25 hover:border-roseAccent text-berryDeep flex items-center justify-center transition">
+            <i class="fa-solid fa-arrow-left text-xs"></i>
+          </button>
+          <button id="next-achievement" aria-label="Next Achievement" class="w-10 h-10 rounded-full bg-roseAccent text-white hover:brightness-105 flex items-center justify-center transition shadow-rose-soft">
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <div class="lg:col-span-7 silk-card rounded-[2rem] p-7 sm:p-10 bg-gradient-to-br from-white via-[#F4F7F5] to-blushSilk border-roseAccent/30 flex flex-col justify-between min-h-[290px]" id="achievement-spotlight"></div>
+        <div class="lg:col-span-5 flex flex-col justify-between gap-2.5" id="achievement-list"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 07. MY HOBBIES (Hobbies & Personal Aspirations Toggle)                -->
+    <!-- ===================================================================== -->
+    <section id="hobbies" class="scroll-mt-24">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-widest text-roseAccent block mb-2">07 / Passions & Dream Adventures</span>
+          <h2 class="font-serifDisplay text-3xl sm:text-5xl font-bold text-berryDeep">Hobbies, Interests & Aspirations</h2>
+        </div>
+
+        <div class="inline-flex p-1.5 rounded-full bg-white border border-roseAccent/20 shadow-sm">
+          <button id="tab-current-hobbies" onclick="switchHobbyView('current')" class="px-5 py-2 rounded-full text-xs font-semibold bg-roseAccent text-white transition">
+            Hobbies & Interests
+          </button>
+          <button id="tab-future-hobbies" onclick="switchHobbyView('try')" class="px-5 py-2 rounded-full text-xs font-medium text-mauveMuted hover:text-berryDeep transition">
+            Personal Aspirations
+          </button>
+        </div>
+      </div>
+
+      <!-- Current Hobbies Grid -->
+      <div id="hobbies-current" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="silk-card rounded-3xl p-6 space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg">
+            <i class="fa-solid fa-book-bookmark"></i>
+          </div>
+          <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Reading & Creative Writing</h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Immersing in inspiring books and crafting heartfelt stories with the dream of publishing my own book.
+          </p>
+        </div>
+
+        <div class="silk-card rounded-3xl p-6 space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg">
+            <i class="fa-solid fa-paintbrush"></i>
+          </div>
+          <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Drawing & Art Styles</h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Sketching, illustrating, and exploring diverse visual art styles that express beauty and imagination.
+          </p>
+        </div>
+
+        <div class="silk-card rounded-3xl p-6 space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg">
+            <i class="fa-solid fa-kitchen-set"></i>
+          </div>
+          <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Cooking & Recipe Experiments</h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Experimenting with flavorful dishes and sharing warm homemade meals with loved ones.
+          </p>
+        </div>
+
+        <div class="silk-card rounded-3xl p-6 space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg">
+            <i class="fa-solid fa-tv"></i>
+          </div>
+          <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Anime & Romantic Comedies</h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Unwinding with heartwarming anime stories and uplifting romantic comedy series.
+          </p>
+        </div>
+
+        <div class="silk-card rounded-3xl p-6 space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg">
+            <i class="fa-solid fa-person-running"></i>
+          </div>
+          <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Music, Jogging & Fitness</h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Listening to soothing playlists, jogging outdoors, and exercising to stay energized and balanced.
+          </p>
+        </div>
+
+        <div class="silk-card rounded-3xl p-6 space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg">
+            <i class="fa-solid fa-language"></i>
+          </div>
+          <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Japanese, Arabic & Nature</h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Learning Japanese and Arabic languages while appreciating world cultures and peaceful nature walks.
+          </p>
+        </div>
+      </div>
+
+      <!-- Personal Aspirations (Things I Want to Try & Achieve) -->
+      <div id="hobbies-try" class="hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="silk-card rounded-3xl p-6 border-roseAccent/30 space-y-2.5">
+          <span class="px-3 py-1 rounded-full bg-blushSilk text-roseAccent font-mono text-xs">Aspiration #01</span>
+          <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Travel to Japan & Teach English</h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Experience Japan’s rich culture firsthand and fulfill my dream of becoming an English teacher in Japan.
+          </p>
+        </div>
+
+        <div class="silk-card rounded-3xl p-6 border-roseAccent/30 space-y-2.5">
+          <span class="px-3 py-1 rounded-full bg-blushSilk text-roseAccent font-mono text-xs">Aspiration #02</span>
+          <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Write & Publish My Own Book</h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Turn my creative writing passion into a published book that inspires readers around the world.
+          </p>
+        </div>
+
+        <div class="silk-card rounded-3xl p-6 border-roseAccent/30 space-y-2.5">
+          <span class="px-3 py-1 rounded-full bg-blushSilk text-roseAccent font-mono text-xs">Aspiration #03</span>
+          <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Establish a Cozy Bookstore & Business</h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Open my own charming bookstore alongside a thriving, customer-loved business venture.
+          </p>
+        </div>
+
+        <div class="silk-card rounded-3xl p-6 border-roseAccent/30 space-y-2.5">
+          <span class="px-3 py-1 rounded-full bg-blushSilk text-roseAccent font-mono text-xs">Aspiration #04</span>
+          <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Become a College Instructor</h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Inspire and mentor future business and marketing students in higher education.
+          </p>
+        </div>
+
+        <div class="silk-card rounded-3xl p-6 border-roseAccent/30 space-y-2.5 sm:col-span-2">
+          <span class="px-3 py-1 rounded-full bg-blushSilk text-roseAccent font-mono text-xs">Aspiration #05</span>
+          <h3 class="font-serifDisplay font-bold text-xl text-berryDeep">Explore International Careers & World Travel</h3>
+          <p class="text-xs sm:text-sm text-mauveMuted leading-relaxed">
+            Pursue international career opportunities, travel across different countries, and embrace new cultural adventures.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 08. MY GOALS                                                          -->
+    <!-- ===================================================================== -->
+    <section id="goals" class="scroll-mt-24">
+      <div class="silk-card rounded-[2.25rem] p-7 sm:p-11 bg-gradient-to-br from-white via-[#F4F7F5] to-blushSilk border-roseAccent/25">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="font-mono text-xs uppercase tracking-widest text-roseAccent block mb-2">08 / Vision & Roadmap</span>
+          <h2 class="font-serifDisplay text-3xl sm:text-5xl font-bold text-berryDeep">Personal & Career Goals</h2>
+          <p class="text-sm text-mauveMuted mt-2">
+            Guided by faith, hard work, and compassion to build a meaningful, abundant, and peaceful life.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Personal Goals -->
+          <div class="rounded-3xl bg-white/90 border border-roseAccent/20 p-6 sm:p-8 space-y-4">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg">
+                <i class="fa-solid fa-house-chimney-heart"></i>
+              </div>
+              <h3 class="font-serifDisplay text-2xl font-bold text-berryDeep">Personal Goals</h3>
+            </div>
+            <ul class="space-y-3 text-sm text-mauveMuted">
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-roseAccent mt-1"></i>
+                <span>Achieve lasting <strong class="text-berryDeep">financial independence and stability</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-roseAccent mt-1"></i>
+                <span>Own a <strong class="text-berryDeep">house, a car, and a successful business</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-roseAccent mt-1"></i>
+                <span>Build a <strong class="text-berryDeep">simple, peaceful, and comfortable life</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-roseAccent mt-1"></i>
+                <span>Support my beloved family and <strong class="text-roseAccent">help people in need, particularly orphaned children</strong>.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Career Goals -->
+          <div class="rounded-3xl bg-white/90 border border-roseAccent/20 p-6 sm:p-8 space-y-4">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-lg">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <h3 class="font-serifDisplay text-2xl font-bold text-berryDeep">Career Goals</h3>
+            </div>
+            <ul class="space-y-3 text-sm text-mauveMuted">
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-star text-roseAccent mt-1 text-xs"></i>
+                <span>Complete my <strong class="text-berryDeep">BSBA degree in Marketing Management</strong> at Opol Community College.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-star text-roseAccent mt-1 text-xs"></i>
+                <span>Pass the <strong class="text-berryDeep">Civil Service Examination</strong> and pursue <strong class="text-berryDeep">postgraduate studies</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-star text-roseAccent mt-1 text-xs"></i>
+                <span>Establish and manage a <strong class="text-berryDeep">successful business</strong> alongside remote work as a <strong class="text-berryDeep">Virtual Assistant</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-star text-roseAccent mt-1 text-xs"></i>
+                <span>Become a <strong class="text-berryDeep">teacher or college instructor</strong> and pursue my dream of <strong class="text-roseAccent">teaching English in Japan</strong>.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 09. COMMUNITY INVOLVEMENT AND ENGAGEMENT                              -->
+    <!-- ===================================================================== -->
+    <section id="community" class="scroll-mt-24">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="font-mono text-xs uppercase tracking-widest text-roseAccent block mb-2">09 / Kindness & Service</span>
+        <h2 class="font-serifDisplay text-3xl sm:text-5xl font-bold text-berryDeep">Community Involvement & Engagement</h2>
+        <p class="font-serifDisplay italic text-lg text-roseAccent mt-2">
+          “I believe that meaningful contributions begin with small acts of kindness, compassion, and willingness to help others.”
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="silk-card rounded-3xl p-7 flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-school"></i>
+          </div>
+          <div>
+            <span class="font-mono text-[11px] text-roseAccent uppercase">Campus Engagement</span>
+            <h3 class="font-serifDisplay text-xl font-bold text-berryDeep mt-0.5">School Participation</h3>
+            <p class="text-xs sm:text-sm text-mauveMuted mt-2 leading-relaxed">
+              Actively participated in academic activities, research projects, and collaborative school initiatives at Opol Community College.
+            </p>
+          </div>
+        </div>
+
+        <div class="silk-card rounded-3xl p-7 flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-handshake-angle"></i>
+          </div>
+          <div>
+            <span class="font-mono text-[11px] text-roseAccent uppercase">Collaboration</span>
+            <h3 class="font-serifDisplay text-xl font-bold text-berryDeep mt-0.5">Peer Support</h3>
+            <p class="text-xs sm:text-sm text-mauveMuted mt-2 leading-relaxed">
+              Always willing to assist classmates, encourage fellow working students, and share knowledge through teamwork and collaboration.
+            </p>
+          </div>
+        </div>
+
+        <div class="silk-card rounded-3xl p-7 flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+          </div>
+          <div>
+            <span class="font-mono text-[11px] text-roseAccent uppercase">Outreach & Volunteering</span>
+            <h3 class="font-serifDisplay text-xl font-bold text-berryDeep mt-0.5">Community Service Interest</h3>
+            <p class="text-xs sm:text-sm text-mauveMuted mt-2 leading-relaxed">
+              Passionate about participating in outreach programs, volunteer activities, and community development initiatives that uplift others.
+            </p>
+          </div>
+        </div>
+
+        <div class="silk-card rounded-3xl p-7 flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-blushSilk text-roseAccent flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-ribbon"></i>
+          </div>
+          <div>
+            <span class="font-mono text-[11px] text-roseAccent uppercase">Heart for Orphans</span>
+            <h3 class="font-serifDisplay text-xl font-bold text-berryDeep mt-0.5">Charitable Advocacy</h3>
+            <p class="text-xs sm:text-sm text-mauveMuted mt-2 leading-relaxed">
+              Aspires to support orphanages and underprivileged individuals through consistent donations, mentorship, and genuine acts of kindness.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Formal Executive Footer -->
+  <footer class="border-t border-roseAccent/15 bg-[#EBF0EC] mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 pb-8 border-b border-roseAccent/15">
+        <div class="space-y-2">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-full bg-gradient-to-br from-roseAccent to-champagneGold text-white flex items-center justify-center font-serifDisplay italic font-bold text-base">MB</span>
+            <span class="font-serifDisplay font-bold text-xl text-berryDeep">4A_Bordaje_PersonalPortfolio</span>
+          </div>
+          <p class="text-xs text-mauveMuted max-w-md">
+            Crafted with grace and purpose by <strong class="text-berryDeep">Merry Karylle D. Bordaje</strong> (Section 4A) — BSBA Marketing Management, Opol Community College.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <button onclick="runLinkDiagnostics()" class="px-4 py-2.5 rounded-full bg-white border border-roseAccent/25 hover:border-roseAccent text-xs font-medium text-berryDeep transition flex items-center gap-2">
+            <i class="fa-solid fa-circle-check text-roseAccent"></i>
+            <span>Verify All 9 Sections</span>
+          </button>
+          <a href="#home" class="px-5 py-2.5 rounded-full bg-roseAccent text-white font-semibold text-xs hover:brightness-105 transition flex items-center gap-1.5 shadow-rose-soft">
+            <span>Back to Top</span>
+            <i class="fa-solid fa-arrow-up"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-mauveMuted font-mono">
+        <span>© 2026 Merry Karylle D. Bordaje. All Rights Reserved.</span>
+        <span>“Dream big, stay humble, work hard, and trust God's plans.”</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Toast Notification Helper
+    function showToast(title, message, iconClass = 'fa-heart') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'pointer-events-auto bg-white border border-roseAccent/35 text-plumText px-4 py-3.5 rounded-2xl shadow-rose-soft flex items-start gap-3 transition-all duration-300 translate-y-2 opacity-0';
+      toast.innerHTML = `
+        <i class="fa-solid ${iconClass} text-roseAccent mt-0.5"></i>
+        <div class="text-xs">
+          <p class="font-bold text-berryDeep">${title}</p>
+          <p class="text-mauveMuted mt-0.5">${message}</p>
+        </div>
+      `;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => toast.remove(), 300);
+      }, 3600);
+    }
+
+    // 2. Live Philippine Time
+    function updateLiveClock() {
+      const clockEl = document.getElementById('ph-live-clock');
+      if (!clockEl) return;
+      try {
+        const now = new Date();
+        const formatter = new Intl.DateTimeFormat('en-PH', {
+          timeZone: 'Asia/Manila',
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+          hour12: true
+        });
+        clockEl.textContent = `${formatter.format(now)} PHT`;
+      } catch (err) {
+        clockEl.textContent = new Date().toLocaleTimeString();
+      }
+    }
+    updateLiveClock();
+    setInterval(updateLiveClock, 1000);
+
+    // 3. Mobile Drawer Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      mobileMenuIcon.className = isHidden ? 'fa-solid fa-bars text-base' : 'fa-solid fa-xmark text-base';
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuIcon.className = 'fa-solid fa-bars text-base';
+      });
+    });
+
+    // 4. Scroll-Spy Active Navigation
+    const sections = document.querySelectorAll('main section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let currentSection = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 140;
+        if (window.scrollY >= sectionTop) {
+          currentSection = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${currentSection}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // 5. Copy Portfolio Link
+    function copyPortfolioUrl() {
+      const textToCopy = window.location.href.startsWith('http')
+        ? window.location.href
+        : '4A_Bordaje_PersonalPortfolio';
+      const tempInput = document.createElement('input');
+      tempInput.value = textToCopy;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Copied to Clipboard', `Copied: ${textToCopy}`);
+      } catch (err) {
+        showToast('Portfolio ID', '4A_Bordaje_PersonalPortfolio');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // 6. Skills Filter
+    const filterButtons = document.querySelectorAll('.skill-filter-btn');
+    const skillItems = document.querySelectorAll('.skill-item');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-filter');
+
+        filterButtons.forEach(b => {
+          b.classList.remove('active', 'bg-roseAccent', 'text-white', 'font-semibold');
+          b.classList.add('bg-white', 'border', 'border-roseAccent/20', 'text-mauveMuted');
+        });
+        btn.classList.add('active', 'bg-roseAccent', 'text-white', 'font-semibold');
+        btn.classList.remove('bg-white', 'border', 'border-roseAccent/20', 'text-mauveMuted');
+
+        skillItems.forEach(item => {
+          const cat = item.getAttribute('data-category');
+          if (selected === 'all' || cat === selected) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // 7. Experience Accordion
+    function toggleExperience(buttonEl) {
+      const body = buttonEl.nextElementSibling;
+      const icon = buttonEl.querySelector('.fa-chevron-down');
+      const isHidden = body.classList.toggle('hidden');
+      if (icon) {
+        icon.style.transform = isHidden ? 'rotate(0deg)' : 'rotate(180deg)';
+      }
+    }
+
+    // 8. Achievements Spotlight Deck
+    const achievementsData = [
+      {
+        badge: 'College Distinction',
+        year: 'Opol Community College',
+        title: 'Dean’s List Awardee',
+        institution: 'BSBA Major in Marketing Management • Section 4A',
+        description: 'Recognized on the College Dean’s List for outstanding scholastic achievement while actively balancing employment and research leadership.',
+        icon: 'fa-trophy'
+      },
+      {
+        badge: 'Consistent Academic Excellence',
+        year: 'Elementary to Senior High',
+        title: 'Consistent Honor Student',
+        institution: 'City Central Elem • Cogon NHS • Senior High School',
+        description: 'Maintained an unbroken record of academic excellence from Elementary School through Senior High School, graduating With Honors at every level.',
+        icon: 'fa-graduation-cap'
+      },
+      {
+        badge: 'Scholastic Recognition',
+        year: 'Academic Honors',
+        title: 'Academic Ribbons & Medals',
+        institution: 'School-Wide Academic Commendations',
+        description: 'Received numerous academic ribbons and medals celebrating consistent diligence, high grades, and exemplary student conduct.',
+        icon: 'fa-medal'
+      },
+      {
+        badge: 'Visual Arts Recognition',
+        year: 'Creative Competitions',
+        title: 'Poster-Making Competitions',
+        institution: 'School Art & Advocacy Contests',
+        description: 'Earned certificates and medals through participation in school poster-making competitions, showcasing artistic creativity and visual storytelling.',
+        icon: 'fa-palette'
+      },
+      {
+        badge: 'Literary & Ideation Recognition',
+        year: 'Creative Competitions',
+        title: 'Slogan-Making Competitions',
+        institution: 'School Literary & Creative Contests',
+        description: 'Received certificates and medals for impactful slogan-making contributions that combined persuasive messaging with creative flair.',
+        icon: 'fa-pen-nib'
+      },
+      {
+        badge: 'Continuous Professional Growth',
+        year: '15 Certified Programs',
+        title: 'Seminars and Trainings',
+        institution: 'Professional, Business & Leadership Workshops',
+        description: 'Earned 15 certificates from various seminars and training programs dedicated to business, personal development, and leadership readiness.',
+        icon: 'fa-certificate'
+      }
+    ];
+
+    let currentAchievementIdx = 0;
+
+    function renderAchievements() {
+      const spotlight = document.getElementById('achievement-spotlight');
+      const listContainer = document.getElementById('achievement-list');
+      const counter = document.getElementById('achievement-counter');
+      const activeItem = achievementsData[currentAchievementIdx];
+
+      counter.textContent = `0${currentAchievementIdx + 1} / 0${achievementsData.length}`;
+
+      spotlight.innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="px-3.5 py-1 rounded-full bg-roseAccent text-white font-mono text-xs font-semibold">
+              ${activeItem.badge}
+            </span>
+            <span class="font-mono text-xs text-mauveMuted">${activeItem.year}</span>
+          </div>
+          <div class="w-14 h-14 rounded-2xl bg-blushSilk border border-roseAccent/25 flex items-center justify-center text-roseAccent text-2xl">
+            <i class="fa-solid ${activeItem.icon}"></i>
+          </div>
+          <div>
+            <h3 class="font-serifDisplay text-2xl sm:text-4xl font-bold text-berryDeep">${activeItem.title}</h3>
+            <p class="text-sm text-roseAccent font-semibold mt-1">${activeItem.institution}</p>
+          </div>
+          <p class="text-sm sm:text-base text-mauveMuted leading-relaxed pt-2">
+            ${activeItem.description}
+          </p>
+        </div>
+        <div class="pt-6 mt-6 border-t border-roseAccent/15 flex items-center justify-between text-xs font-mono text-mauveMuted">
+          <span>Merry Karylle D. Bordaje</span>
+          <span class="text-roseAccent">Click any item to view →</span>
+        </div>
+      `;
+
+      listContainer.innerHTML = achievementsData.map((item, index) => {
+        const isSelected = index === currentAchievementIdx;
+        return `
+          <button onclick="selectAchievement(${index})" class="w-full text-left px-4 py-3 rounded-2xl border transition flex items-center justify-between gap-3 ${
+            isSelected
+              ? 'bg-roseAccent text-white border-roseAccent shadow-rose-soft'
+              : 'bg-white border-roseAccent/15 text-berryDeep hover:border-roseAccent/40'
+          }">
+            <div class="flex items-center gap-3">
+              <span class="font-mono text-xs ${isSelected ? 'text-emerald-200 font-bold' : 'text-roseAccent'}">0${index + 1}</span>
+              <div>
+                <p class="font-serifDisplay font-bold text-base leading-tight">${item.title}</p>
+                <p class="text-[11px] ${isSelected ? 'text-emerald-100' : 'text-mauveMuted'}">${item.year}</p>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs ${isSelected ? 'text-white' : 'text-roseAccent/40'}"></i>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectAchievement(index) {
+      currentAchievementIdx = index;
+      renderAchievements();
+    }
+
+    document.getElementById('prev-achievement').addEventListener('click', () => {
+      currentAchievementIdx = (currentAchievementIdx - 1 + achievementsData.length) % achievementsData.length;
+      renderAchievements();
+    });
+
+    document.getElementById('next-achievement').addEventListener('click', () => {
+      currentAchievementIdx = (currentAchievementIdx + 1) % achievementsData.length;
+      renderAchievements();
+    });
+
+    renderAchievements();
+
+    // 9. Hobbies & Aspirations Switcher
+    function switchHobbyView(mode) {
+      const currentGrid = document.getElementById('hobbies-current');
+      const tryGrid = document.getElementById('hobbies-try');
+      const tabCurrent = document.getElementById('tab-current-hobbies');
+      const tabTry = document.getElementById('tab-future-hobbies');
+
+      if (mode === 'current') {
+        currentGrid.classList.remove('hidden');
+        tryGrid.classList.add('hidden');
+        tabCurrent.className = 'px-5 py-2 rounded-full text-xs font-semibold bg-roseAccent text-white transition';
+        tabTry.className = 'px-5 py-2 rounded-full text-xs font-medium text-mauveMuted hover:text-berryDeep transition';
+      } else {
+        currentGrid.classList.add('hidden');
+        tryGrid.classList.remove('hidden');
+        tabTry.className = 'px-5 py-2 rounded-full text-xs font-semibold bg-roseAccent text-white transition';
+        tabCurrent.className = 'px-5 py-2 rounded-full text-xs font-medium text-mauveMuted hover:text-berryDeep transition';
+      }
+    }
+
+    // 10. Section Verification
+    function runLinkDiagnostics() {
+      const requiredIds = ['home', 'about', 'education', 'skills', 'experiences', 'achievements', 'hobbies', 'goals', 'community'];
+      const missing = requiredIds.filter(id => !document.getElementById(id));
+      if (missing.length === 0) {
+        showToast('All 9 Sections Verified!', 'Every navigation link and section for Merry Karylle D. Bordaje is complete.');
+      } else {
+        showToast('Check Sections', `Missing IDs: ${missing.join(', ')}`, 'fa-triangle-exclamation');
+      }
+    }
+  </script>
+</body>
+</html>
